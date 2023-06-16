@@ -46,6 +46,16 @@ Aan het einde van de week had ik de onboarding met werkende JavaScript in Svelte
 
 # Week 3
 
-Maandag ben ik bezig geweest om visuals te maken
+Deze week heb ik het design verbeterd en Svelte beter gaan leren
+
+Ik ben bezig geweest om visuals te maken voor de app. We hadden nog geen regenton gemaakt het home scherm, dus dit was de eerste prioriteit. Ik heb op hun website gekeken naar hun visuals en die gekopieerd naar illustrator. Hetzelfde heb ik gedaan voor een aantal afbeeldingen van regentonnen en die heb ik in feiten om mijn "artbaord" heen gezet. Zo krijg je een soort moodboard effect. Door dit te doen kan ik snel zien of wat ik maak goed bij de stijl past. Ik heb de regenton zo gemaakt dat ik hem makkelijk zou kunnen animeren. Het idee is dat de hoeveelheid water in de regenton klopt met de visual. Ook heb ik andere visuals gemaakt voor de onboarding, het menu en de tijdlijn op het homescherm. 
+
+Ik samen met mijn team bezig geweest met de flow van de applicatie. Vorige week hadden we de basis, maar nu zijn we gaan brainstormen om dit verder uit te breiden. We hebben nagedacht welke pagina's we allemaal nodig zouden moeten hebben naast de homepagina, hoe we statistieken willen laten zien en hoe we omgaan met de meldingen die moeten worden verstuurd. 
+
+Deze week hebben we extra contact gehad met de opdrachtgever. Ze hadden ons nog extra input gegeven, omdat we afgelopen vrijdag tot de conclusie kwamen dat wij hier nog behoefte naar hadden. Toen we de input kregen hebben we als team hierover gesproken en heb ik dit teruggekoppeld naar het bedrijf. We hebben aangegeven hoe wij dit zagen, de stand van zaken laten weten en hebben de visuals laten zien.  Hier hebben we ook weer reactie op gehad en toen zijn we weer verder gegaan.
+
+Ook ben ik verder gegaan met de onboarding. Afgelopen week had ik een werkende onboarding, maak hij klopte niet helemaal volgens de standaarden. Het submitten van de form ging niet helemaal goed omdat de stappen niet op een semantische manier in de code stonden. Ik heb alle stappen een fieldset gegeven en alleen bij de laatste stap de button een submit functie gegeven. Zo heb ik een hele nette form die ik later meteen kan gebruiken voor de database. Hieraan heb ik ook local storage toegevoegd om de data op te slaan en te laten zien. Ook klopte de styling nog niet helemaal. Ik heb alle visuals in de onboarding verwerkt en wat styling toegepast. Ook heb ik de radio buttons veranderd. Ik koppel radio buttons aan een volgend label. Waardoor als ik op een label klik, hij de radio button selecteert. Ik heb de radio buttons verstopt, waardoor je alleen de labels ziet met visuals. Als je een label(input) selecteert veranderd de achtergrond. Dit allemaal met alleen CSS. 
+
+Deze week ben ik een stuk wijzer geworden met Svelte. Ik heb geleerd hoe de structuur een beetje in elkaar zit en ik ben zelf al componenten gaan bouwen. Zoals voor de header, de navigatie en sectie waar de data worden laten zien. Zoals ik verteld heb, was ik bezig met localstorage. Alleen kwam ik erachter dat de code die ik geschreven had niet werkte in Svelte. Ik ben op onderzoek gegaan hoe ik dit moest doen, en ik heb voor elkaar gekregen hoe ik mijn code moest omzetten.
 
 Dinsdag 
