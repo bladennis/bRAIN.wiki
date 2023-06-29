@@ -70,7 +70,7 @@ Ik heb de onboarding nog aangepast. Uit de design review bleek dat het allemaal 
 
 Ook heb ik de onboarding die ik vanilla JavaScript had gemaakt werkend gemaakt met Svelte. Dus kostte erg veel tijd omdat dit best lastig vond om te begrijpen. Ik heb veel de docs en ook chatgpt gebruikt. Ik begrijp het nu nog steeds niet precies, en ik zou het ook niet zo uit mijn hoofd kunnen schijven.
 
-Week 5
+# Week 5
 
 Deze week gingen de puntjes op de i
 
