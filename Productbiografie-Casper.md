@@ -7,7 +7,7 @@ Omdat dit probleem ontstaan was ben ik gaan kijken naar een alternatieve API. Hi
 
 Deze week hebben we ook een Weekly Nerd gehad over een persoon in het werkveld die ging vertellen hoe ze binnen het bedrijf te werk gaan met welke tools. Hierin kwam Svelte naar voren en dit leek me een mooie moment om toe te passen in ons project voor wat extra uitdaging. Ik gooide het idee in de groep en nadat iedereen ermee akkoord was heb ik de taak op me genomen om het op te gaan zetten. Toen ik dit gedaan had ben ik bezig geweest met basis routing van een aantal pagina's, het opzetten van static assets die we dan kunnen inladen en een eerste fetch waarvan de data ingeladen op pagina's werden.
 
-![image](https://github.com/DennisHvA/bRAIN/assets/56598338/2da990cd-5e62-40e5-9ab2-f7ad6535514a)
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/ceeb492c-b907-48c3-ad62-ffbe94adedc6)
 
 Op vrijdag hadden we dan onze eerste gesprek met de opdrachtgevers. Het was een relaxte eerste ontmoeting en ze zijn erg geinteresseerd in wat we doen. Tijdens het gesprek hebben we onze eerste design's laten zien en het eerste klikbare prototype getoond op basis van de projectomschrijving. Ze waren al redelijk tevreden met wat we tot dusver hebben kunnen maken en hebben verder feedback gegeven aan ons. We konden verder met ons designs die we nu dan ook met code kunnen gaan uitwerken.
 
@@ -21,6 +21,18 @@ Data tonen in Svelte werkt ook net even anders, dus ik ben bezig geweest met het
 Verder heb ik hier en daar wat tweaks gedaan in de code om het netter te maken en ben ik voornamelijk bezig geweest in het oefenen met Svelte en hebben we digitaal contact gehad met de opdrachtgever op vrijdag.
 
 # Week 3
+In het gesprek de vorige week hebben we te horen gekregen dat het liefst voor meerdere gebruikers gebruikt moet kunnen worden (indien dit ons lukt binnen de tijd) en om dit mogelijk te kunnen maken met we database opzetten en gaan kijken naar mogelijke manieren van authenticatie van verschillende gebruikers. Hiervoor kwam de methode van een magic link via email naar voren als idee. Verder hebben we besloten om ons te gaan verdiepen in Hygraph en GraphQL voor het opzetten van onze database.
+
+Ik ben deze week dan ook druk bezig geweest in het aanmaken van zo'n databases, het leren van GraphQL en hoe we die doormiddel van de node module graphql-request kunnen communiceren tussen Svelte en Hygraph. Ook ben ik druk bezig geweest met permissies voor de endpoint en het uitvoeren van queries en mutations en hoe dat in z'n werking gaat.
+
+Voorbeeld van een query om data op te halen:
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/3cbb5802-09e5-4461-8397-471ca2d1e779)
+
+En de data die ik er vervolgens uit krijg:
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/64f37477-ba4a-45dd-8844-272f672fab1a)
+
 
 # Week 4
 
