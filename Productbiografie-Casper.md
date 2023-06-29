@@ -43,3 +43,18 @@ Ik heb alle data uit onze database verder als test allemaal een keer geloopt op 
 ![image](https://github.com/DennisHvA/bRAIN/assets/56598338/4bfa0862-9b46-4799-8013-6e825e65b730)
 
 # Week 5
+In de laatste week ben ik veel bezig geweest met het afronden van alles, zo ben ik bezig geweest met de onboarding zo maken dat je pas naar volgende stap kan als je de velden hebt ingevuld (anders word er aangegeven wat nog niet ingevuld is) en heb ik de laatste elementen op de home pagina dynamisch gemaakt en de animaties gekoppeld aan de juiste momenten zoals leeg maken van de ton.
+
+Als eerst ben ik gaan kijken hoe ik per stap kan controleren of de inputs in alleen die niet ingevuld zijn. Dennis had hier al een hele stap ingemaakt aangezien hij ook de code voor de stappen had uitgeschreven. Ik heb na wat kleine tweaks de check kunnen toevoegen die ervoor zorgt dat je alleen verder gaat wanneer alles ingevuld is.
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/3c72625a-1d05-40df-ace4-f7e321ffa6bd)
+
+Vervolgens ben ik bezig geweest met het leeg maken van de ton zelf op de home pagina. Als eerst met het koppelen van de animatie zelf. Alle CSS voor de animatie was al in orde gemaakt en ik hoefde alleen de script die ervoor zorgt dat het getoond werd te maken. Dit doen we door 100% te delen door de maximale inhoud van de ton en dat te vermenigvuldigen met de huidige inhoud. Deze percentage geven we vervolgens als CSS variabelen mee aan de juist object in een SVG om de goeie grootte te krijgen.
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/355ec73e-f0cb-476f-bc49-588e1ec26eb3)
+
+Daarnaast ben ik met de leeg functionaliteit zelf bezig geweest en heb ik ervoor gezorgd dat de waardes naar 0 gaan wanneer dit uitgevoerd wordt. Daar is vervolgens de animatie aangekoppeld en heb ik de waardes boven de ton aangepast.
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/6d2da1af-e072-4c08-b12b-f6725537da01)
+
+Als allerlaatste heb ik een kleine opzet gemaakt van hoe het eruit zou zien als de ton vol zou zijn en welke notificatie dan getoond moet worden. Wederom was het design ervoor al uitgewerkt en was dit voornamelijk een dingetje in JavaScript waarbij een class werd toegevoegd wanneer die vol is.
