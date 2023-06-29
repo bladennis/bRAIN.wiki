@@ -7,9 +7,18 @@ Omdat dit probleem ontstaan was ben ik gaan kijken naar een alternatieve API. Hi
 
 Deze week hebben we ook een Weekly Nerd gehad over een persoon in het werkveld die ging vertellen hoe ze binnen het bedrijf te werk gaan met welke tools. Hierin kwam Svelte naar voren en dit leek me een mooie moment om toe te passen in ons project voor wat extra uitdaging. Ik gooide het idee in de groep en nadat iedereen ermee akkoord was heb ik de taak op me genomen om het op te gaan zetten. Toen ik dit gedaan had ben ik bezig geweest met basis routing van een aantal pagina's, het opzetten van static assets die we dan kunnen inladen en een eerste fetch waarvan de data ingeladen op pagina's werden.
 
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/2da990cd-5e62-40e5-9ab2-f7ad6535514a)
+
 Op vrijdag hadden we dan onze eerste gesprek met de opdrachtgevers. Het was een relaxte eerste ontmoeting en ze zijn erg geinteresseerd in wat we doen. Tijdens het gesprek hebben we onze eerste design's laten zien en het eerste klikbare prototype getoond op basis van de projectomschrijving. Ze waren al redelijk tevreden met wat we tot dusver hebben kunnen maken en hebben verder feedback gegeven aan ons. We konden verder met ons designs die we nu dan ook met code kunnen gaan uitwerken.
 
 # Week 2
+In de tweede week ben ik begonnen met de prototypes die we nu nog in vanilla HTML, CSS en JavaScript gemaakt hebben voor het eerste gesprek om te zetten in Svelte. Aangezien we allemaal nog totaal nieuw hierin zijn was het even ontdekken hoe het framework dit oppakt. Na enige gepuzzel waren we eruit gekomen en konden we alles er in gaan verwerken.
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/1c1acca4-5447-4444-a764-7af08dbf4063)
+
+Data tonen in Svelte werkt ook net even anders, dus ik ben bezig geweest met het inladen van de fetch data uit de Open Meteo API en hoe ik die wil tonen op de pagina. We hebben als design besloten om een soort week kalender te tonen op de home pagina waarin je kan zien wanneer het regent. Wanneer er regen valt laten we regendruppels zien en anders niet. Hier hebben we later nog getoond hoeveel mm er zou vallen.
+
+Verder heb ik hier en daar wat tweaks gedaan in de code om het netter te maken en ben ik voornamelijk bezig geweest in het oefenen met Svelte en hebben we digitaal contact gehad met de opdrachtgever op vrijdag.
 
 # Week 3
 
