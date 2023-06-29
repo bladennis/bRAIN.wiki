@@ -58,4 +58,28 @@ Ook ben ik verder gegaan met de onboarding. Afgelopen week had ik een werkende o
 
 Deze week ben ik een stuk wijzer geworden met Svelte. Ik heb geleerd hoe de structuur een beetje in elkaar zit en ik ben zelf al componenten gaan bouwen. Zoals voor de header, de navigatie en sectie waar de data worden laten zien. Zoals ik verteld heb, was ik bezig met localstorage. Alleen kwam ik erachter dat de code die ik geschreven had niet werkte in Svelte. Ik ben op onderzoek gegaan hoe ik dit moest doen, en ik heb voor elkaar gekregen hoe ik mijn code moest omzetten.
 
-Dinsdag 
+# Week 4
+
+Deze week ben ik een stuk technischer bezig geweest. 
+
+Afgelopen week was ik onder andere bezig met de onboarding. Ik heb ook verteld dat ik deze zo opgezet dat ik deze had klaar staan om te gebruiken met een database. Vorige week werkte hij met localstorage, en deze week zijn we bezig geweest om de data in de database te zetten. Mijn teamgenoot heeft hier al meer ervaring mee dus heb ik hier meegekeken om te testen hoe dit werkt. We gebruiken Hygraph en ik heb hier toegang voor. Ik heb misschien niet veel code hierover geschreven maar ik heb wel veel meegekeken en geprobeerd dit begrijpen. Zoals waardes in de database aanpassen lukt allemaal goed. 
+
+Ook ben ik bezig geweest om van het prototype een PWA te maken. Het prototype moet voor mobiel werken, en het liefst ook een app zijn dus leek ons dit wel een must dat hij installable is. Omdat we in Svelte werken gaat dit natuurlijk anders, dus heb ik veel gezocht en de docs gebruikt om erachter te komen hoe dit precies moet. Ik heb een service worker toegevoegd die tot nu toe nog niets doet, een manifest en nog wat andere kleine dingen zodat hij installable was. 
+
+Ik heb de onboarding nog aangepast. Uit de design review bleek dat het allemaal nog niet duidelijk was. Vooral waarom er bepaalde gegevens ingevuld moeten worden en of de gebruiker weet wat de data is. Ik heb dit dus iets andere neergezet en de styling nog iets aangepast. 
+
+Ook heb ik de onboarding die ik vanilla JavaScript had gemaakt werkend gemaakt met Svelte. Dus kostte erg veel tijd omdat dit best lastig vond om te begrijpen. Ik heb veel de docs en ook chatgpt gebruikt. Ik begrijp het nu nog steeds niet precies, en ik zou het ook niet zo uit mijn hoofd kunnen schijven.
+
+Week 5
+
+Deze week gingen de puntjes op de i
+
+Om de onboarding helemaal af te maken heb ik nog extra illustraties gemaakt. Eerst hadden we dat je moest invullen wat het dakoppervlak was, maar uit feedback kwam dat gebruikers dit vaak niet weten. En al helemaal niet als het een schuin of een puntdak is. Dus heb ik versimpeld door oppervlakte van je huis in te vullen. Het idee is dat we hier dan een factor/percentage op zetten voor een punt of schuin dak. Ook heb ik dat als je in het begin bijvoorbeeld een punt dak kiest, dat je dan bij de oppervlakte van je dat ook een puntdak te zien krijgt. Dit heb ik met CSS gedaan met de :has selector :)
+
+Ik heb aardig wat code gerefactord. Ik vind van mijzelf dat ik al snel de juiste html elementen gebruik, maar mijn teamgenoten wat minder. Dus ik heb deze week best vaak wat code omgezet. Zoals divs weggehaald en images uit p tags gehaald :o . Ook heb ik aardig wat oude code weggehaald, comments en andere dingen. 
+
+Afgelopen week moesten we het design van de homepagina omgooien omdat hij niet praktisch was. Hierdoor was het design een stuk minder mooi geworden en moest dit echt veranderen. De weersverwachting en de omgeving van de ton waren de grootste pijnpunten. Hier ben ik mee bezig geweest om allereerst een design en icoontjes te maken. Daarna heb ik een nieuwe homepagina opgezet. Ik heb het design erin gezet en alle Svelte componenten aan toegevoegd. 
+
+Verder heb gekeken naar responsiveness van voornamelijk de onboarding en de weersvoorspelling. De buttons van de onboarding gingen op gekke plekken staan bij een smal scherm. Bij de weervoorspelling lukte het mijn team al een hele tijd niet om dit goed te krijgen. De blokjes een vaste waarde geven werkte niet dus heb ik hier naar gekeken. Ik kwam op calc en dit heb ik voor het eerst gebruikt. Heel handig en dit ga ik zeker vaker gebruiken. 
+
+Ook was ik deze week vrij proactief bezig. Ik heb best veel gestuurd en ook veel in het project board gedaan. In het begin van de week ben ik zelf door de app gegaan en gekeken wat er ontbrak en dit als taken toegevoegd. We hebben hier naar gekeken en aangevuld waar nodig. Ik heb veel taken verdeeld en echt de controle genomen zodat we langzamer hand alle taken hadden gedaan die nodig waren voor de core functionaliteit.
