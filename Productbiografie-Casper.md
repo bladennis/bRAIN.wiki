@@ -33,7 +33,13 @@ En de data die ik er vervolgens uit krijg:
 
 ![image](https://github.com/DennisHvA/bRAIN/assets/56598338/64f37477-ba4a-45dd-8844-272f672fab1a)
 
-
 # Week 4
+Gedurende de vierde week ben ik begonnen met het toepassen van de database in de applicatie, ik ben bezig geweest met de onboarding pagina om de ingevulde data in de database gestopt te krijgen die vervolgens op de gegevens pagina weer getoond kunnen worden. Na een tijdje te hebben zitten proberen was dit me gelukt voor alle tekst inputs. Dit was nog niet gelukt voor de options omdat ik continu de waarde "on" kreeg. Om wel verder te kunnen met de prototype heb ik gekozen om voor nu de waarde van een plat dak standaard mee te sturen. Deze is ook het makkelijkst toe te passen in de berekening van hoeveel water we hebben opgevangen.
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/1c080d48-79b4-4f14-8e74-681e1ca64946)
+
+Ik heb alle data uit onze database verder als test allemaal een keer geloopt op de pagina om te zien hoe we dit samen met Svelte kunnen tonen, aangezien dat graphql standaard maar 10 resultaten liet zien was het nodig om een "last" argument mee te geven in de query, ter test hebben we nu maar 1000 neergezet omdat we weten dat we daar bij lange na niet terecht zullen komen. Dit zit nog niet in de onderstaande screenshot verwerkt.
+
+![image](https://github.com/DennisHvA/bRAIN/assets/56598338/4bfa0862-9b46-4799-8013-6e825e65b730)
 
 # Week 5
