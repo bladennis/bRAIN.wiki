@@ -1,6 +1,6 @@
 Inhoudsopgave
 
-[Week 5](https://github.com/DennisHvA/bRAIN/wiki/productbiografie-dennis/#week-5)
+[Week 5](#week-5)
 
 # Week 1
 
