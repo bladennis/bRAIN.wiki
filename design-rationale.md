@@ -1,0 +1,1 @@
+bekijk de design rationale [hier](https://github.com/DennisHvA/bRAIN/blob/main/DesignRationale.pdf)
