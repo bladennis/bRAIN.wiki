@@ -184,6 +184,7 @@ function updateProgressIndicator() {
     }
  }
 </script>
+```
 
 <img width="413" alt="Scherm­afbeelding 2023-07-01 om 15 36 57" src="https://github.com/DennisHvA/bRAIN/assets/94405795/02be8cdc-14f4-488d-bff2-b50736615c74">
 
