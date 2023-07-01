@@ -27,6 +27,10 @@ Vrijdag hadden we een afspraak met het bedrijf over onze voortgang. Hieruit kwam
 * Alles zit erin
 * Huisstijl van hun website gebruiken vond hij goed
 
+[Een eerste opzet van de onboarding](https://github.com/DennisHvA/bRAIN/tree/html-flow)
+
+<img width="842" alt="Scherm­afbeelding 2023-07-01 om 15 20 44" src="https://github.com/DennisHvA/bRAIN/assets/94405795/08074a61-4a9d-4bf6-b7db-b50bfe8d4bce">
+
 ## Week 2
 
 Deze week ben ik bezig geweest met het design over te zetten naar code. 
@@ -54,6 +58,40 @@ Aan het einde van de week had ik de onboarding met werkende JavaScript in Svelte
 * Design maken voor de homepagina/ regenton
 * Animaties zouden leuk zijn
 
+```css
+{
+    --hue-color: 190;
+
+    --color-blue-dark: #384b61;
+    --color-blue-light: #7faec5;
+    --color-white: white;
+    --color-grey: #fafafa;
+    --color-green: #4ecd5d;
+
+    --color-title-dark: var(--color-blue-dark);
+    --color-title-light: var(--color-blue-light);
+    --color-body: hsl(var(--hue-color), 24%, 35%);
+
+    --color-hover: hsl(var(--hue-color), 64%, 15%);
+
+    --color-background: white;
+
+    --font-title: 'Raleway', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+
+    --font-size-1: 2.5rem;
+    --font-size-2: 1.5rem;
+    --font-size-body: 1rem;
+
+    --font-weight-medium: 500;
+    --font-weight-semi-bold: 600;
+
+    --shadow: 0 4px 6px rgba(174, 190, 205, .3);
+}
+```
+
+<img width="457" alt="Scherm­afbeelding 2023-07-01 om 15 28 15" src="https://github.com/DennisHvA/bRAIN/assets/94405795/f21d1b9b-9aed-4505-a260-cc7859874f65">
+
 ## Week 3
 
 Deze week heb ik het design verbeterd en Svelte beter gaan leren
@@ -68,6 +106,30 @@ Ook ben ik verder gegaan met de onboarding. Afgelopen week had ik een werkende o
 
 Deze week ben ik een stuk wijzer geworden met Svelte. Ik heb geleerd hoe de structuur een beetje in elkaar zit en ik ben zelf al componenten gaan bouwen. Zoals voor de header, de navigatie en sectie waar de data worden laten zien. Zoals ik verteld heb, was ik bezig met localstorage. Alleen kwam ik erachter dat de code die ik geschreven had niet werkte in Svelte. Ik ben op onderzoek gegaan hoe ik dit moest doen, en ik heb voor elkaar gekregen hoe ik mijn code moest omzetten.
 
+```html
+<input type="radio" name="daktype" id="plat" checked />
+<label for="plat">
+   <img src="/images/plat.png" alt="">
+</label>
+<input type="radio" name="daktype" id="schuin"/>
+<label for="schuin">
+   <img src="/images/schuin.png" alt="">
+</label>
+   <input type="radio" name="daktype" id="punt"/>
+<label for="punt">
+   <img src="/images/punt.png" alt="">
+</label>
+```
+
+```css
+input[type=radio]:checked + label {
+  background-color: var(--color-blue-light);
+  transition: .5s;
+}
+```
+
+<img width="435" alt="Scherm­afbeelding 2023-07-01 om 15 35 11" src="https://github.com/DennisHvA/bRAIN/assets/94405795/2db5631c-34c8-48d5-a79e-7195c4e9b048">
+
 ## Week 4
 
 Deze week ben ik een stuk technischer bezig geweest. 
@@ -79,6 +141,51 @@ Ook ben ik bezig geweest om van het prototype een PWA te maken. Het prototype mo
 Ik heb de onboarding nog aangepast. Uit de design review bleek dat het allemaal nog niet duidelijk was. Vooral waarom er bepaalde gegevens ingevuld moeten worden en of de gebruiker weet wat de data is. Ik heb dit dus iets andere neergezet en de styling nog iets aangepast. 
 
 Ook heb ik de onboarding die ik vanilla JavaScript had gemaakt werkend gemaakt met Svelte. Dus kostte erg veel tijd omdat dit best lastig vond om te begrijpen. Ik heb veel de docs en ook chatgpt gebruikt. Ik begrijp het nu nog steeds niet precies, en ik zou het ook niet zo uit mijn hoofd kunnen schijven.
+
+```svelte
+<script>
+import { onMount } from 'svelte';
+
+let currentStep = 1;
+let circles;
+let steps;
+
+onMount(() => {
+   circles = document.getElementsByClassName('circle');
+   steps = document.getElementsByClassName('step');
+   updateProgressIndicator();
+ });
+
+function updateProgressIndicator() {
+   for (let i = 0; i < circles.length; i++) {
+      if (i === currentStep - 1) {
+        circles[i].style.backgroundColor = 'var(--color-green)';
+      } else {
+        circles[i].style.backgroundColor = 'transparent';
+      }
+    }
+ }
+
+ function nextStep() {
+    if (currentStep < steps.length && document.getElementById(`step-${currentStep}`).checkValidity()) {
+      steps[currentStep - 1].classList.remove('active');
+      currentStep++;
+      steps[currentStep - 1].classList.add('active');
+      updateProgressIndicator();
+    }
+ }
+
+ function previousStep() {
+    if (currentStep > 1) {
+      steps[currentStep - 1].classList.remove('active');
+      currentStep--;
+      steps[currentStep - 1].classList.add('active');
+      updateProgressIndicator();
+    }
+ }
+</script>
+
+<img width="413" alt="Scherm­afbeelding 2023-07-01 om 15 36 57" src="https://github.com/DennisHvA/bRAIN/assets/94405795/02be8cdc-14f4-488d-bff2-b50736615c74">
 
 ## Week 5
 
@@ -93,3 +200,5 @@ Afgelopen week moesten we het design van de homepagina omgooien omdat hij niet p
 Verder heb gekeken naar responsiveness van voornamelijk de onboarding en de weersvoorspelling. De buttons van de onboarding gingen op gekke plekken staan bij een smal scherm. Bij de weervoorspelling lukte het mijn team al een hele tijd niet om dit goed te krijgen. De blokjes een vaste waarde geven werkte niet dus heb ik hier naar gekeken. Ik kwam op calc en dit heb ik voor het eerst gebruikt. Heel handig en dit ga ik zeker vaker gebruiken. 
 
 Ook was ik deze week vrij proactief bezig. Ik heb best veel gestuurd en ook veel in het project board gedaan. In het begin van de week ben ik zelf door de app gegaan en gekeken wat er ontbrak en dit als taken toegevoegd. We hebben hier naar gekeken en aangevuld waar nodig. Ik heb veel taken verdeeld en echt de controle genomen zodat we langzamer hand alle taken hadden gedaan die nodig waren voor de core functionaliteit.
+
+Wil je weten waar we zijn geëindigd? Bekijk het [https://b-rain.vercel.app/](prototype) of de [design rationale](https://github.com/DennisHvA/bRAIN/blob/main/DesignRationale.pdf) :)
