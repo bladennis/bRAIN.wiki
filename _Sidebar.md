@@ -1,5 +1,9 @@
-# Design Rationale
+# Documents
+* [Case](https://github.com/DennisHvA/bRAIN/wiki/case)
 * [Debriefing](https://github.com/DennisHvA/bRAIN/wiki/debriefing)
+
+# Design Rationale
+* [Design Rationale](https://github.com/DennisHvA/bRAIN/wiki/design-rationale)
 
 # Productbiografie
 * [Dennis](https://github.com/DennisHvA/bRAIN/wiki/productbiografie-dennis)
