@@ -1,8 +1,8 @@
-Inhoudsopgave
+# Productbiografie
 
 [Week 5](#week-5)
 
-# Week 1
+## Week 1
 
 Deze ben ik van start gegaan met het project.
 
@@ -21,7 +21,7 @@ Vrijdag hadden we een afspraak met het bedrijf over onze voortgang. Hieruit kwam
 * Alles zit erin
 * Huisstijl van hun website gebruiken vond hij goed
 
-# Week 2
+## Week 2
 
 Deze week ben ik bezig geweest met het design over te zetten naar code. 
 
@@ -48,7 +48,7 @@ Aan het einde van de week had ik de onboarding met werkende JavaScript in Svelte
 * Design maken voor de homepagina/ regenton
 * Animaties zouden leuk zijn
 
-# Week 3
+## Week 3
 
 Deze week heb ik het design verbeterd en Svelte beter gaan leren
 
@@ -62,7 +62,7 @@ Ook ben ik verder gegaan met de onboarding. Afgelopen week had ik een werkende o
 
 Deze week ben ik een stuk wijzer geworden met Svelte. Ik heb geleerd hoe de structuur een beetje in elkaar zit en ik ben zelf al componenten gaan bouwen. Zoals voor de header, de navigatie en sectie waar de data worden laten zien. Zoals ik verteld heb, was ik bezig met localstorage. Alleen kwam ik erachter dat de code die ik geschreven had niet werkte in Svelte. Ik ben op onderzoek gegaan hoe ik dit moest doen, en ik heb voor elkaar gekregen hoe ik mijn code moest omzetten.
 
-# Week 4
+## Week 4
 
 Deze week ben ik een stuk technischer bezig geweest. 
 
@@ -74,7 +74,7 @@ Ik heb de onboarding nog aangepast. Uit de design review bleek dat het allemaal 
 
 Ook heb ik de onboarding die ik vanilla JavaScript had gemaakt werkend gemaakt met Svelte. Dus kostte erg veel tijd omdat dit best lastig vond om te begrijpen. Ik heb veel de docs en ook chatgpt gebruikt. Ik begrijp het nu nog steeds niet precies, en ik zou het ook niet zo uit mijn hoofd kunnen schijven.
 
-# Week 5
+## Week 5
 
 Deze week gingen de puntjes op de i
 
