@@ -50,16 +50,16 @@ Er moet een deelbare link naar het prototype zijn die Spatwater en kan gebruiken
 
 7. Randvoorwaarden
 
-•	Een tool voor bewoners waarmee er berekend wordt wanneer de regenton vol zit
-•	Er moet te zien zijn wanneer het weer zal gaan regenen
-•	Er moet te zien zijn hoe vol de regenton is
-•	Een melding gestuurd worden als hij vol is en als hij geleegd moet worden
-•	Het moet visueel aantrekkelijk en gebruiksvriendelijk zijn
-•	Aan de hand van het prototype moet het idee goed naar boven komen
+* Een tool voor bewoners waarmee er berekend wordt wanneer de regenton vol zit
+* Er moet te zien zijn wanneer het weer zal gaan regenen
+* Er moet te zien zijn hoe vol de regenton is
+* Een melding gestuurd worden als hij vol is en als hij geleegd moet worden
+* Het moet visueel aantrekkelijk en gebruiksvriendelijk zijn
+* Aan de hand van het prototype moet het idee goed naar boven komen
 
 Extra:
-•	Op basis van locatie het weer & bereking van het dakoppervlak
-•	Het deel voor de gemeente
+* Op basis van locatie het weer & bereking van het dakoppervlak
+* Het deel voor de gemeente
 
 8. Gebruikers van het eindresultaat
 
